@@ -13,6 +13,8 @@ thing in the room still awake, so of course the mosquito picks it.
 import os
 
 LINE = (
+    # The em dash is one Unicode character (U+2014) and counts as one
+    # toward the 94; do not replace it with "--" or the count changes.
     "3 a.m., by the glowing phone charger, I bit your scrolling thumb "
     "\u2014 the only thing still awake."
 )
